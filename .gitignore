@@ -1,0 +1,25 @@
+# Build outputs: all reproducible (tools/xlat/gen_c.py, tools/build_pc.py,
+# tools/build_dos.py), including the generated C and the DOS executables
+/build/
+
+# The player's ROM, for the tests and MKBIN, and the data file made from
+# it: never tracked
+*.nes
+SMB3.BIN
+
+# NESASM's symbol output
+*.fns
+
+# Run outputs: RAM dumps, picture dumps, profiles, logs
+/ram.bin
+/ref_ram.bin
+*.idx
+prof.txt
+*.err
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local tool settings
+.claude/settings.local.json
